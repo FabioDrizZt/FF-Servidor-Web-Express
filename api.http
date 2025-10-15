@@ -1,0 +1,29 @@
+GET http://localhost:3000/
+
+###
+
+GET http://localhost:3000/html
+
+###
+
+GET http://localhost:3000/json
+
+###
+
+GET http://localhost:3000/contacto
+
+###
+
+GET http://localhost:3000/nosotros
+
+###
+
+GET http://localhost:3000/contacto/telefono
+
+### 
+
+GET http://localhost:3000/contacto/correo
+
+###
+
+GET http://localhost:3000/api/v1/peliculas
